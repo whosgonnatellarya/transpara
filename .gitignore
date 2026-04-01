@@ -9,3 +9,7 @@ __pycache__/
 backend/.venv/
 backend/.ruff_cache/
 coverage/
+*.log
+*.tsbuildinfo
+*.egg-info/
+.claude.gemini.backup
