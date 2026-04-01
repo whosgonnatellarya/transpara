@@ -1,0 +1,22 @@
+{
+  "name": "transpara-extension",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@transpara/shared": "file:../shared"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.9.1",
+    "@types/chrome": "^0.0.273",
+    "eslint": "^9.9.1",
+    "typescript": "^5.5.4",
+    "typescript-eslint": "^8.3.0",
+    "vitest": "^2.0.5"
+  }
+}

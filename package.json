@@ -1,0 +1,13 @@
+{
+  "name": "transpara",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["dashboard", "extension", "shared"],
+  "scripts": {
+    "dev:dashboard": "npm --workspace dashboard run dev",
+    "build:dashboard": "npm --workspace dashboard run build",
+    "test:dashboard": "npm --workspace dashboard run test",
+    "build:extension": "npm --workspace extension run build",
+    "test:extension": "npm --workspace extension run test"
+  }
+}

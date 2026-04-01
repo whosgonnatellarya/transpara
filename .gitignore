@@ -1,0 +1,11 @@
+.venv/
+.claude
+.env
+node_modules/
+dist/
+.pytest_cache/
+__pycache__/
+*.pyc
+backend/.venv/
+backend/.ruff_cache/
+coverage/

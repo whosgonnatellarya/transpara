@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Transpara",
+  "version": "0.1.0",
+  "description": "Analyze product sustainability and supply-chain transparency.",
+  "permissions": ["activeTab", "storage", "scripting"],
+  "host_permissions": ["http://localhost:8000/*", "https://*/*", "http://*/*"],
+  "background": {
+    "service_worker": "dist/src/background/index.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "src/popup/index.html",
+    "default_title": "Transpara"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*/*", "http://*/*"],
+      "js": ["dist/src/content/index.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
